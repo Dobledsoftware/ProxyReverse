@@ -18,6 +18,7 @@ jobs:
         username: ${{ secrets.SERVER_USER }}
         password: ${{ secrets.SERVER_PASSWORD }}
         script: |
+          set -e
           echo "Iniciando despliegue de ProxyReverse — versión: ${{ github.ref_name }}"
           cd /var/apps/reverseProxy
 
